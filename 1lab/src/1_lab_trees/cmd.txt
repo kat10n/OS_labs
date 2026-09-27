@@ -1,0 +1,6 @@
+create 10
+add 10 5
+add 10 15
+print
+minleaf
+exit
