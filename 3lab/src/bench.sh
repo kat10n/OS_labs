@@ -17,7 +17,7 @@ for n in $SIZES; do
     for p in $THREADS; do
         best=""
         for r in $(seq $RUNS); do
-            t=$(./msort -t "$p" -n "$n" -s 42 | awk '/Время/ {print $3}')
+            t=$(./msort -t "$p" -n "$n" | awk '/Время/ {print $3}')
             [ -z "$t" ] && { echo "ошибка запуска"; exit 1; }
             if [ -z "$best" ] || awk "BEGIN{exit !($t < $best)}"; then best=$t; fi
         done
