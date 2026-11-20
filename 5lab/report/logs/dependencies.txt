@@ -1,0 +1,4 @@
+ 0x0000000000000001 (NEEDED)             Shared library: [lib1.so]
+ 0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+ 0x000000000000001d (RUNPATH)            Library runpath: [$ORIGIN]
+ 0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
