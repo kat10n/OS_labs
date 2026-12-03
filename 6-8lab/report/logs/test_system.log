@@ -1,0 +1,21 @@
+> create 10 -1
+Ok: 447105
+> create 20 10
+Ok: 447111
+> create 30 20
+Ok: 447115
+> heartbit 150
+Ok
+> exec 10 3 1 2 3
+Ok:10: 6
+> kill -9 447111
+Heartbit: node 20 is unavailable now
+Heartbit: node 30 is unavailable now
+> exec 10 2 8 9
+Ok:10: 17
+> exec 30 1 5
+Error:30: Node is unavailable
+> create 40 20
+Error: Parent is unavailable
+> exit
+exit code: 0

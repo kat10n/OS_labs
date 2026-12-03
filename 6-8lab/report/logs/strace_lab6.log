@@ -1,0 +1,333 @@
+200516 20:59:48.907620 execve("./controller", ["./controller"], 0x7fffd3945d10 /* 107 vars */) = 0
+200516 20:59:48.913310 clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0x7ff42ed6f590) = 200517
+200517 20:59:48.913620 execve("./node", ["node", "200516", "10", "-1"], 0x7ffefe65b758 /* 107 vars */ <unfinished ...>
+200516 20:59:48.913780 clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x7ff42e6dbce8, parent_tid=0x7ff42e6db990, exit_signal=0, stack=0x7ff42dedb000, stack_size=0x7ffbc0, tls=0x7ff42e6db6c0} => {parent_tid=[200518]}, 88) = 200518
+200517 20:59:48.913917 <... execve resumed>) = 0
+200516 20:59:48.914018 clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x7ff42dedace8, parent_tid=0x7ff42deda990, exit_signal=0, stack=0x7ff42d6da000, stack_size=0x7ffbc0, tls=0x7ff42deda6c0} => {parent_tid=[200519]}, 88) = 200519
+200516 20:59:48.914207 write(6, "\1\0\0\0\0\0\0\0", 8) = 8
+200516 20:59:48.914252 write(8, "\1\0\0\0\0\0\0\0", 8) = 8
+200519 20:59:48.914337 socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC, 0) = 9
+200519 20:59:48.914402 connect(9, {sa_family=AF_UNIX, sun_path="/tmp/oslab_200516_10"}, 22) = -1 ENOENT (No such file or directory)
+200517 20:59:48.920226 clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x7f442e7fdce8, parent_tid=0x7f442e7fd990, exit_signal=0, stack=0x7f442dffd000, stack_size=0x7ffbc0, tls=0x7f442e7fd6c0} => {parent_tid=[200520]}, 88) = 200520
+200517 20:59:48.920491 clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x7f442dffcce8, parent_tid=0x7f442dffc990, exit_signal=0, stack=0x7f442d7fc000, stack_size=0x7ffbc0, tls=0x7f442dffc6c0} => {parent_tid=[200521]}, 88) = 200521
+200517 20:59:48.920688 unlink("/tmp/oslab_200516_10") = -1 ENOENT (No such file or directory)
+200517 20:59:48.920728 socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC, 0) = 9
+200517 20:59:48.920761 bind(9, {sa_family=AF_UNIX, sun_path="/tmp/oslab_200516_10"}, 22) = 0
+200517 20:59:48.920807 listen(9, 100)   = 0
+200517 20:59:48.920830 getsockname(9, {sa_family=AF_UNIX, sun_path="/tmp/oslab_200516_10"}, [128 => 23]) = 0
+200517 20:59:48.920866 write(6, "\1\0\0\0\0\0\0\0", 8) = 8
+200517 20:59:48.920904 write(8, "\1\0\0\0\0\0\0\0", 8) = 8
+200517 20:59:48.920968 clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x7f442d7fbce8, parent_tid=0x7f442d7fb990, exit_signal=0, stack=0x7f442cffb000, stack_size=0x7ffbc0, tls=0x7f442d7fb6c0} => {parent_tid=[200522]}, 88) = 200522
+200519 20:59:49.098142 socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC, 0) = 9
+200519 20:59:49.099243 connect(9, {sa_family=AF_UNIX, sun_path="/tmp/oslab_200516_10"}, 22) = 0
+200521 20:59:49.099537 accept4(9, NULL, NULL, SOCK_CLOEXEC) = 10
+200519 20:59:49.099665 getsockopt(9, SOL_SOCKET, SO_ERROR <unfinished ...>
+200521 20:59:49.099706 getpeername(10 <unfinished ...>
+200519 20:59:49.099724 <... getsockopt resumed>, [0], [4]) = 0
+200521 20:59:49.099803 <... getpeername resumed>, {sa_family=AF_UNIX}, [128 => 2]) = 0
+200519 20:59:49.099821 getsockname(9, {sa_family=AF_UNIX}, [128 => 2]) = 0
+200521 20:59:49.099860 getsockname(10 <unfinished ...>
+200519 20:59:49.099875 getpeername(9, {sa_family=AF_UNIX, sun_path="/tmp/oslab_200516_10"}, [128 => 23]) = 0
+200519 20:59:49.099951 getsockopt(9, SOL_SOCKET, SO_PEERCRED <unfinished ...>
+200521 20:59:49.099976 <... getsockname resumed>, {sa_family=AF_UNIX, sun_path="/tmp/oslab_200516_10"}, [128 => 23]) = 0
+200519 20:59:49.099991 <... getsockopt resumed>, {pid=200517, uid=1000, gid=1000}, [12]) = 0
+200521 20:59:49.100040 getpeername(10, {sa_family=AF_UNIX}, [128 => 2]) = 0
+200521 20:59:49.100095 getsockopt(10, SOL_SOCKET, SO_PEERCRED, {pid=200516, uid=1000, gid=1000}, [12]) = 0
+200519 20:59:49.100241 write(6, "\1\0\0\0\0\0\0\0", 8) = 8
+200521 20:59:49.100347 write(6, "\1\0\0\0\0\0\0\0", 8) = 8
+200519 20:59:49.100599 recvfrom(9, 0x7ff4280019c8, 12, 0, NULL, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+200521 20:59:49.100679 recvfrom(10, 0x7f4428001328, 12, 0, NULL, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+200521 20:59:49.100818 sendto(10, "\377\0\0\0\0\0\0\0\1\177", 10, 0, NULL, 0) = 10
+200519 20:59:49.101376 sendto(9, "\377\0\0\0\0\0\0\0\1\177", 10, 0, NULL, 0) = 10
+200521 20:59:49.101786 recvfrom(10 <unfinished ...>
+200519 20:59:49.101844 recvfrom(9 <unfinished ...>
+200521 20:59:49.101889 <... recvfrom resumed>, "\377\0\0\0\0\0\0\0\1\177", 12, 0, NULL, NULL) = 10
+200519 20:59:49.101940 <... recvfrom resumed>, "\377\0\0\0\0\0\0\0\1\177", 12, 0, NULL, NULL) = 10
+200519 20:59:49.102043 recvfrom(9 <unfinished ...>
+200521 20:59:49.102064 recvfrom(10 <unfinished ...>
+200519 20:59:49.102082 <... recvfrom resumed>, 0x7ff4280019d2, 2, 0, NULL, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+200521 20:59:49.102146 <... recvfrom resumed>, 0x7f4428001332, 2, 0, NULL, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+200519 20:59:49.102183 sendto(9, "\3", 1, 0, NULL, 0) = 1
+200521 20:59:49.102289 sendto(10, "\3", 1, 0, NULL, 0) = 1
+200519 20:59:49.102395 recvfrom(9 <unfinished ...>
+200521 20:59:49.102415 recvfrom(10 <unfinished ...>
+200519 20:59:49.102433 <... recvfrom resumed>, "\3", 2, 0, NULL, NULL) = 1
+200521 20:59:49.102465 <... recvfrom resumed>, "\3", 2, 0, NULL, NULL) = 1
+200519 20:59:49.102538 recvfrom(9 <unfinished ...>
+200521 20:59:49.102570 recvfrom(10 <unfinished ...>
+200519 20:59:49.102588 <... recvfrom resumed>, 0x7ff4280019d3, 53, 0, NULL, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+200521 20:59:49.102609 <... recvfrom resumed>, 0x7f4428001333, 53, 0, NULL, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+200519 20:59:49.102672 sendto(9, "\1NULL\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0", 53, 0, NULL, 0 <unfinished ...>
+200521 20:59:49.102708 sendto(10, "\1NULL\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0", 53, 0, NULL, 0 <unfinished ...>
+200519 20:59:49.102740 <... sendto resumed>) = 53
+200521 20:59:49.102759 <... sendto resumed>) = 53
+200519 20:59:49.102859 recvfrom(9 <unfinished ...>
+200521 20:59:49.102878 recvfrom(10 <unfinished ...>
+200519 20:59:49.102895 <... recvfrom resumed>, "\1NULL\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0", 53, 0, NULL, NULL) = 53
+200521 20:59:49.102927 <... recvfrom resumed>, "\1NULL\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0", 53, 0, NULL, NULL) = 53
+200519 20:59:49.103002 recvfrom(9 <unfinished ...>
+200521 20:59:49.103034 recvfrom(10 <unfinished ...>
+200519 20:59:49.103049 <... recvfrom resumed>, 0x7ff428003d38, 8192, 0, NULL, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+200521 20:59:49.103067 <... recvfrom resumed>, 0x7f4428003e18, 8192, 0, NULL, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+200519 20:59:49.103124 sendto(9, "\4\32\5READY\vSocket-Type\0\0\0\4PAIR", 28, 0, NULL, 0 <unfinished ...>
+200521 20:59:49.103156 sendto(10, "\4\32\5READY\vSocket-Type\0\0\0\4PAIR", 28, 0, NULL, 0 <unfinished ...>
+200519 20:59:49.103185 <... sendto resumed>) = 28
+200521 20:59:49.103202 <... sendto resumed>) = 28
+200519 20:59:49.103290 recvfrom(9 <unfinished ...>
+200521 20:59:49.103307 recvfrom(10 <unfinished ...>
+200519 20:59:49.103324 <... recvfrom resumed>, "\4\32\5READY\vSocket-Type\0\0\0\4PAIR", 8192, 0, NULL, NULL) = 28
+200521 20:59:49.103353 <... recvfrom resumed>, "\4\32\5READY\vSocket-Type\0\0\0\4PAIR", 8192, 0, NULL, NULL) = 28
+200519 20:59:49.103425 sendto(9, "\0\00710 PING", 9, 0, NULL, 0 <unfinished ...>
+200521 20:59:49.103456 write(8, "\1\0\0\0\0\0\0\0", 8 <unfinished ...>
+200519 20:59:49.103478 <... sendto resumed>) = 9
+200521 20:59:49.103495 <... write resumed>) = 8
+200521 20:59:49.103668 recvfrom(10, "\0\00710 PING", 8192, 0, NULL, NULL) = 9
+200517 20:59:49.103947 write(6, "\1\0\0\0\0\0\0\0", 8) = 8
+200521 20:59:49.104185 sendto(10, "\0\tA 10 ping", 11, 0, NULL, 0) = 11
+200519 20:59:49.104335 recvfrom(9, "\0\tA 10 ping", 8192, 0, NULL, NULL) = 11
+200519 20:59:49.104477 write(8, "\1\0\0\0\0\0\0\0", 8) = 8
+200516 20:59:49.104771 write(1, "Ok: 200517\n", 11) = 11
+200516 20:59:49.104911 write(6, "\1\0\0\0\0\0\0\0", 8) = 8
+200519 20:59:49.105275 sendto(9, "\0\00710 PING", 9, 0, NULL, 0) = 9
+200521 20:59:49.105373 recvfrom(10, "\0\00710 PING", 8192, 0, NULL, NULL) = 9
+200521 20:59:49.105487 write(8, "\1\0\0\0\0\0\0\0", 8) = 8
+200517 20:59:49.105827 write(6, "\1\0\0\0\0\0\0\0", 8) = 8
+200521 20:59:49.106043 sendto(10, "\0\tA 10 ping", 11, 0, NULL, 0) = 11
+200519 20:59:49.106210 recvfrom(9, "\0\tA 10 ping", 8192, 0, NULL, NULL) = 11
+200519 20:59:49.106374 write(8, "\1\0\0\0\0\0\0\0", 8) = 8
+200516 20:59:49.106585 clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0x7ff42ed6f590) = 200523
+200516 20:59:49.107041 write(6, "\1\0\0\0\0\0\0\0", 8) = 8
+200523 20:59:49.107102 execve("./node", ["node", "200516", "20", "-1"], 0x7ffefe65b758 /* 107 vars */ <unfinished ...>
+200519 20:59:49.107373 sendto(9, "\0\n10 LINK 20", 12, 0, NULL, 0) = 12
+200521 20:59:49.107495 recvfrom(10, "\0\n10 LINK 20", 8192, 0, NULL, NULL) = 12
+200523 20:59:49.107577 <... execve resumed>) = 0
+200521 20:59:49.107619 write(8, "\1\0\0\0\0\0\0\0", 8) = 8
+200517 20:59:49.108108 write(6, "\1\0\0\0\0\0\0\0", 8) = 8
+200517 20:59:49.108172 write(11, "\1\0\0\0\0\0\0\0", 8) = 8
+200521 20:59:49.108359 sendto(10, "\0\tA 10 link", 11, 0, NULL, 0) = 11
+200521 20:59:49.108407 socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC, 0 <unfinished ...>
+200519 20:59:49.108444 recvfrom(9 <unfinished ...>
+200521 20:59:49.108457 <... socket resumed>) = 12
+200519 20:59:49.108467 <... recvfrom resumed>, "\0\tA 10 link", 8192, 0, NULL, NULL) = 11
+200519 20:59:49.108528 write(8, "\1\0\0\0\0\0\0\0", 8) = 8
+200521 20:59:49.108579 connect(12, {sa_family=AF_UNIX, sun_path="/tmp/oslab_200516_20"}, 22) = -1 ENOENT (No such file or directory)
+200516 20:59:49.108819 write(6, "\1\0\0\0\0\0\0\0", 8) = 8
+200519 20:59:49.109014 sendto(9, "\0\00720 PING", 9, 0, NULL, 0) = 9
+200521 20:59:49.109088 recvfrom(10, "\0\00720 PING", 8192, 0, NULL, NULL) = 9
+200521 20:59:49.109254 write(8, "\1\0\0\0\0\0\0\0", 8) = 8
+200523 20:59:49.115272 clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x7f19fcf4cce8, parent_tid=0x7f19fcf4c990, exit_signal=0, stack=0x7f19fc74c000, stack_size=0x7ffbc0, tls=0x7f19fcf4c6c0} => {parent_tid=[200524]}, 88) = 200524
+200523 20:59:49.115651 clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x7f19fc74bce8, parent_tid=0x7f19fc74b990, exit_signal=0, stack=0x7f19fbf4b000, stack_size=0x7ffbc0, tls=0x7f19fc74b6c0} => {parent_tid=[200525]}, 88) = 200525
+200523 20:59:49.115911 unlink("/tmp/oslab_200516_20") = -1 ENOENT (No such file or directory)
+200523 20:59:49.115938 socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC, 0) = 9
+200523 20:59:49.115972 bind(9, {sa_family=AF_UNIX, sun_path="/tmp/oslab_200516_20"}, 22) = 0
+200523 20:59:49.116015 listen(9, 100)   = 0
+200523 20:59:49.116034 getsockname(9, {sa_family=AF_UNIX, sun_path="/tmp/oslab_200516_20"}, [128 => 23]) = 0
+200523 20:59:49.116066 write(6, "\1\0\0\0\0\0\0\0", 8) = 8
+200523 20:59:49.116098 write(8, "\1\0\0\0\0\0\0\0", 8) = 8
+200523 20:59:49.116200 clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x7f19fbf4ace8, parent_tid=0x7f19fbf4a990, exit_signal=0, stack=0x7f19fb74a000, stack_size=0x7ffbc0, tls=0x7f19fbf4a6c0} => {parent_tid=[200526]}, 88) = 200526
+200521 20:59:49.292833 socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC, 0) = 12
+200521 20:59:49.293514 connect(12, {sa_family=AF_UNIX, sun_path="/tmp/oslab_200516_20"}, 22) = 0
+200525 20:59:49.293870 accept4(9, NULL, NULL, SOCK_CLOEXEC <unfinished ...>
+200521 20:59:49.293895 getsockopt(12, SOL_SOCKET, SO_ERROR, [0], [4]) = 0
+200525 20:59:49.293980 <... accept4 resumed>) = 10
+200521 20:59:49.294040 getsockname(12 <unfinished ...>
+200525 20:59:49.294083 getpeername(10 <unfinished ...>
+200521 20:59:49.294105 <... getsockname resumed>, {sa_family=AF_UNIX}, [128 => 2]) = 0
+200525 20:59:49.294173 <... getpeername resumed>, {sa_family=AF_UNIX}, [128 => 2]) = 0
+200521 20:59:49.294195 getpeername(12, {sa_family=AF_UNIX, sun_path="/tmp/oslab_200516_20"}, [128 => 23]) = 0
+200525 20:59:49.294266 getsockname(10 <unfinished ...>
+200521 20:59:49.294286 getsockopt(12, SOL_SOCKET, SO_PEERCRED, {pid=200523, uid=1000, gid=1000}, [12]) = 0
+200525 20:59:49.294359 <... getsockname resumed>, {sa_family=AF_UNIX, sun_path="/tmp/oslab_200516_20"}, [128 => 23]) = 0
+200525 20:59:49.294473 getpeername(10, {sa_family=AF_UNIX}, [128 => 2]) = 0
+200525 20:59:49.294725 getsockopt(10, SOL_SOCKET, SO_PEERCRED <unfinished ...>
+200521 20:59:49.294816 write(6, "\1\0\0\0\0\0\0\0", 8) = 8
+200525 20:59:49.294917 <... getsockopt resumed>, {pid=200517, uid=1000, gid=1000}, [12]) = 0
+200525 20:59:49.295174 write(6, "\1\0\0\0\0\0\0\0", 8) = 8
+200521 20:59:49.295316 recvfrom(12, 0x7f44280120e8, 12, 0, NULL, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+200521 20:59:49.295504 sendto(12, "\377\0\0\0\0\0\0\0\1\177", 10, 0, NULL, 0 <unfinished ...>
+200525 20:59:49.295736 recvfrom(10 <unfinished ...>
+200521 20:59:49.295770 <... sendto resumed>) = 10
+200525 20:59:49.295785 <... recvfrom resumed>, "\377\0\0\0\0\0\0\0\1\177", 12, 0, NULL, NULL) = 10
+200525 20:59:49.295857 recvfrom(10, 0x7f19f4001332, 2, 0, NULL, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+200525 20:59:49.296065 sendto(10, "\377\0\0\0\0\0\0\0\1\177\3", 11, 0, NULL, 0) = 11
+200521 20:59:49.296172 recvfrom(12, "\377\0\0\0\0\0\0\0\1\177\3", 12, 0, NULL, NULL) = 11
+200521 20:59:49.296282 recvfrom(12, 0x7f44280120f3, 53, 0, NULL, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+200521 20:59:49.296365 sendto(12, "\3\1NULL\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0", 54, 0, NULL, 0) = 54
+200525 20:59:49.296423 recvfrom(10, "\3\1", 2, 0, NULL, NULL) = 2
+200525 20:59:49.296530 recvfrom(10, "NULL\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0", 52, 0, NULL, NULL) = 52
+200525 20:59:49.296636 recvfrom(10, 0x7f19f4003e18, 8192, 0, NULL, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+200525 20:59:49.296733 sendto(10, "\1NULL\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0", 53, 0, NULL, 0) = 53
+200521 20:59:49.296809 recvfrom(12, "\1NULL\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0", 53, 0, NULL, NULL) = 53
+200525 20:59:49.296860 sendto(10, "\4\32\5READY\vSocket-Type\0\0\0\4PAIR", 28, 0, NULL, 0) = 28
+200521 20:59:49.296930 recvfrom(12, "\4\32\5READY\vSocket-Type\0\0\0\4PAIR", 8192, 0, NULL, NULL) = 28
+200521 20:59:49.297063 sendto(12, "\4\32\5READY\vSocket-Type\0\0\0\4PAIR\0\00720 PING", 37, 0, NULL, 0) = 37
+200525 20:59:49.297134 recvfrom(10, "\4\32\5READY\vSocket-Type\0\0\0\4PAIR\0\00720 PING", 8192, 0, NULL, NULL) = 37
+200525 20:59:49.297238 write(8, "\1\0\0\0\0\0\0\0", 8) = 8
+200523 20:59:49.298417 write(6, "\1\0\0\0\0\0\0\0", 8) = 8
+200525 20:59:49.298862 sendto(10, "\0\tA 20 ping", 11, 0, NULL, 0) = 11
+200521 20:59:49.298968 recvfrom(12, "\0\tA 20 ping", 8192, 0, NULL, NULL) = 11
+200521 20:59:49.299084 write(11, "\1\0\0\0\0\0\0\0", 8) = 8
+200517 20:59:49.299495 write(6, "\1\0\0\0\0\0\0\0", 8) = 8
+200521 20:59:49.299724 sendto(10, "\0\tA 20 ping", 11, 0, NULL, 0) = 11
+200519 20:59:49.299807 recvfrom(9, "\0\tA 20 ping", 8192, 0, NULL, NULL) = 11
+200519 20:59:49.299925 write(8, "\1\0\0\0\0\0\0\0", 8) = 8
+200516 20:59:49.300232 write(1, "Ok: 200523\n", 11) = 11
+200516 20:59:49.300423 write(6, "\1\0\0\0\0\0\0\0", 8) = 8
+200519 20:59:49.300707 sendto(9, "\0\00720 PING", 9, 0, NULL, 0) = 9
+200521 20:59:49.300794 recvfrom(10, "\0\00720 PING", 8192, 0, NULL, NULL) = 9
+200521 20:59:49.300911 write(8, "\1\0\0\0\0\0\0\0", 8) = 8
+200517 20:59:49.301444 write(6, "\1\0\0\0\0\0\0\0", 8) = 8
+200521 20:59:49.301740 sendto(12, "\0\00720 PING", 9, 0, NULL, 0) = 9
+200525 20:59:49.301871 recvfrom(10, "\0\00720 PING", 8192, 0, NULL, NULL) = 9
+200525 20:59:49.301985 write(8, "\1\0\0\0\0\0\0\0", 8) = 8
+200523 20:59:49.302318 write(6, "\1\0\0\0\0\0\0\0", 8) = 8
+200525 20:59:49.302519 sendto(10, "\0\tA 20 ping", 11, 0, NULL, 0) = 11
+200521 20:59:49.302597 recvfrom(12, "\0\tA 20 ping", 8192, 0, NULL, NULL) = 11
+200521 20:59:49.302703 write(11, "\1\0\0\0\0\0\0\0", 8) = 8
+200517 20:59:49.303196 write(6, "\1\0\0\0\0\0\0\0", 8) = 8
+200521 20:59:49.303396 sendto(10, "\0\tA 20 ping", 11, 0, NULL, 0) = 11
+200519 20:59:49.303473 recvfrom(9, "\0\tA 20 ping", 8192, 0, NULL, NULL) = 11
+200519 20:59:49.303603 write(8, "\1\0\0\0\0\0\0\0", 8) = 8
+200516 20:59:49.303922 write(6, "\1\0\0\0\0\0\0\0", 8) = 8
+200519 20:59:49.304134 sendto(9, "\0\01720 EXEC 3 1 2 3\0\00710 PING", 26, 0, NULL, 0) = 26
+200521 20:59:49.304202 recvfrom(10, "\0\01720 EXEC 3 1 2 3\0\00710 PING", 8192, 0, NULL, NULL) = 26
+200521 20:59:49.304308 write(8, "\1\0\0\0\0\0\0\0", 8) = 8
+200517 20:59:49.304590 write(6, "\1\0\0\0\0\0\0\0", 8) = 8
+200521 20:59:49.304768 sendto(12, "\0\01720 EXEC 3 1 2 3", 17, 0, NULL, 0) = 17
+200525 20:59:49.304832 recvfrom(10, "\0\01720 EXEC 3 1 2 3", 8192, 0, NULL, NULL) = 17
+200517 20:59:49.304899 write(6, "\1\0\0\0\0\0\0\0", 8) = 8
+200525 20:59:49.304930 write(8, "\1\0\0\0\0\0\0\0", 8) = 8
+200521 20:59:49.305140 sendto(10, "\0\tA 10 ping", 11, 0, NULL, 0) = 11
+200519 20:59:49.305208 recvfrom(9, "\0\tA 10 ping", 8192, 0, NULL, NULL) = 11
+200519 20:59:49.305284 write(8, "\1\0\0\0\0\0\0\0", 8) = 8
+200523 20:59:49.325654 write(6, "\1\0\0\0\0\0\0\0", 8) = 8
+200525 20:59:49.326706 sendto(10, "\0\6R 20 6", 8, 0, NULL, 0) = 8
+200521 20:59:49.326996 recvfrom(12, "\0\6R 20 6", 8192, 0, NULL, NULL) = 8
+200521 20:59:49.327302 write(11, "\1\0\0\0\0\0\0\0", 8) = 8
+200517 20:59:49.328044 write(6, "\1\0\0\0\0\0\0\0", 8) = 8
+200521 20:59:49.328343 sendto(10, "\0\6R 20 6", 8, 0, NULL, 0) = 8
+200519 20:59:49.328500 recvfrom(9, "\0\6R 20 6", 8192, 0, NULL, NULL) = 8
+200519 20:59:49.328670 write(8, "\1\0\0\0\0\0\0\0", 8) = 8
+200516 20:59:49.329080 write(1, "Ok:20: 6\n", 9) = 9
+200516 20:59:49.329254 write(6, "\1\0\0\0\0\0\0\0", 8) = 8
+200519 20:59:49.329504 sendto(9, "\0\00710 STOP", 9, 0, NULL, 0) = 9
+200521 20:59:49.329612 recvfrom(10, "\0\00710 STOP", 8192, 0, NULL, NULL) = 9
+200521 20:59:49.329766 write(8, "\1\0\0\0\0\0\0\0", 8) = 8
+200517 20:59:49.330204 write(6, "\1\0\0\0\0\0\0\0", 8) = 8
+200521 20:59:49.330497 sendto(10, "\0\tA 10 stop", 11, 0, NULL, 0) = 11
+200519 20:59:49.330593 recvfrom(9, "\0\tA 10 stop", 8192, 0, NULL, NULL) = 11
+200519 20:59:49.330718 write(8, "\1\0\0\0\0\0\0\0", 8) = 8
+200516 20:59:49.330994 wait4(200517 <unfinished ...>
+200522 20:59:49.380720 +++ exited with 0 +++
+200517 20:59:49.380793 write(4, "\1\0\0\0\0\0\0\0", 8) = 8
+200517 20:59:49.381003 write(8, "\1\0\0\0\0\0\0\0", 8) = 8
+200517 20:59:49.381082 write(11, "\1\0\0\0\0\0\0\0", 8) = 8
+200520 20:59:49.381115 write(6, "\1\0\0\0\0\0\0\0", 8) = 8
+200520 20:59:49.381571 write(6, "\1\0\0\0\0\0\0\0", 8) = 8
+200521 20:59:49.381739 write(11, "\1\0\0\0\0\0\0\0", 8) = 8
+200525 20:59:49.381857 recvfrom(10, "", 8192, 0, NULL, NULL) = 0
+200519 20:59:49.381972 recvfrom(9 <unfinished ...>
+200525 20:59:49.381996 write(6, "\1\0\0\0\0\0\0\0", 8) = 8
+200519 20:59:49.382045 <... recvfrom resumed>, "", 8192, 0, NULL, NULL) = 0
+200521 20:59:49.382095 write(8, "\1\0\0\0\0\0\0\0", 8) = 8
+200519 20:59:49.382214 write(6, "\1\0\0\0\0\0\0\0", 8) = 8
+200520 20:59:49.382421 write(4, "\1\0\0\0\0\0\0\0", 8 <unfinished ...>
+200525 20:59:49.382453 write(8, "\1\0\0\0\0\0\0\0", 8 <unfinished ...>
+200520 20:59:49.382469 <... write resumed>) = 8
+200525 20:59:49.382480 <... write resumed>) = 8
+200523 20:59:49.382938 write(6, "\1\0\0\0\0\0\0\0", 8) = 8
+200525 20:59:49.384159 write(8, "\1\0\0\0\0\0\0\0", 8) = 8
+200520 20:59:49.384633 write(3, "\1\0\0\0\0\0\0\0", 8) = 8
+200517 20:59:49.384915 write(6, "\1\0\0\0\0\0\0\0", 8) = 8
+200520 20:59:49.385282 +++ exited with 0 +++
+200521 20:59:49.385637 +++ exited with 0 +++
+200517 20:59:49.385838 unlink("/tmp/oslab_200516_10") = 0
+200517 20:59:49.386720 +++ exited with 0 +++
+200516 20:59:49.386756 <... wait4 resumed>, NULL, 0, NULL) = 200517
+200516 20:59:49.386806 --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=200517, si_uid=1000, si_status=0, si_utime=0, si_stime=1 /* 0.01 s */} ---
+200516 20:59:49.386890 write(4, "\1\0\0\0\0\0\0\0", 8) = 8
+200516 20:59:49.387267 write(6, "\1\0\0\0\0\0\0\0", 8) = 8
+200516 20:59:49.387337 write(9, "\1\0\0\0\0\0\0\0", 8) = 8
+200516 20:59:49.387391 write(1, "Ok\n", 3) = 3
+200519 20:59:49.387500 write(8, "\1\0\0\0\0\0\0\0", 8) = 8
+200519 20:59:49.387583 socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC, 0) = 10
+200519 20:59:49.387733 connect(10, {sa_family=AF_UNIX, sun_path="/tmp/oslab_200516_20"}, 22) = 0
+200525 20:59:49.387831 accept4(9, NULL, NULL, SOCK_CLOEXEC <unfinished ...>
+200519 20:59:49.387866 getsockopt(10, SOL_SOCKET, SO_ERROR <unfinished ...>
+200525 20:59:49.387889 <... accept4 resumed>) = 10
+200519 20:59:49.387904 <... getsockopt resumed>, [0], [4]) = 0
+200525 20:59:49.387926 getpeername(10, {sa_family=AF_UNIX}, [128 => 2]) = 0
+200525 20:59:49.387999 getsockname(10 <unfinished ...>
+200519 20:59:49.388013 getsockname(10 <unfinished ...>
+200525 20:59:49.388027 <... getsockname resumed>, {sa_family=AF_UNIX, sun_path="/tmp/oslab_200516_20"}, [128 => 23]) = 0
+200519 20:59:49.388044 <... getsockname resumed>, {sa_family=AF_UNIX}, [128 => 2]) = 0
+200525 20:59:49.388064 getpeername(10 <unfinished ...>
+200519 20:59:49.388075 getpeername(10 <unfinished ...>
+200525 20:59:49.388086 <... getpeername resumed>, {sa_family=AF_UNIX}, [128 => 2]) = 0
+200519 20:59:49.388098 <... getpeername resumed>, {sa_family=AF_UNIX, sun_path="/tmp/oslab_200516_20"}, [128 => 23]) = 0
+200525 20:59:49.388110 getsockopt(10, SOL_SOCKET, SO_PEERCRED <unfinished ...>
+200519 20:59:49.388121 getsockopt(10, SOL_SOCKET, SO_PEERCRED <unfinished ...>
+200525 20:59:49.388132 <... getsockopt resumed>, {pid=200516, uid=1000, gid=1000}, [12]) = 0
+200519 20:59:49.388147 <... getsockopt resumed>, {pid=200523, uid=1000, gid=1000}, [12]) = 0
+200525 20:59:49.388302 write(6, "\1\0\0\0\0\0\0\0", 8) = 8
+200519 20:59:49.388358 recvfrom(10, 0x7ff428002448, 12, 0, NULL, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+200519 20:59:49.388429 write(8, "\1\0\0\0\0\0\0\0", 8) = 8
+200519 20:59:49.388575 sendto(10, "\377\0\0\0\0\0\0\0\1\177", 10, 0, NULL, 0 <unfinished ...>
+200525 20:59:49.388629 recvfrom(10 <unfinished ...>
+200519 20:59:49.388643 <... sendto resumed>) = 10
+200525 20:59:49.388657 <... recvfrom resumed>, "\377\0\0\0\0\0\0\0\1\177", 12, 0, NULL, NULL) = 10
+200525 20:59:49.388695 recvfrom(10, 0x7f19f4001332, 2, 0, NULL, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+200525 20:59:49.388848 sendto(10, "\377\0\0\0\0\0\0\0\1\177\3", 11, 0, NULL, 0 <unfinished ...>
+200518 20:59:49.388891 write(4, "\1\0\0\0\0\0\0\0", 8 <unfinished ...>
+200525 20:59:49.388912 <... sendto resumed>) = 11
+200518 20:59:49.388934 <... write resumed>) = 8
+200519 20:59:49.388967 recvfrom(10, "\377\0\0\0\0\0\0\0\1\177\3", 12, 0, NULL, NULL) = 11
+200519 20:59:49.389107 recvfrom(10, 0x7ff428002453, 53, 0, NULL, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+200519 20:59:49.389194 sendto(10, "\3\1NULL\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0", 54, 0, NULL, 0) = 54
+200525 20:59:49.389265 recvfrom(10, "\3\1", 2, 0, NULL, NULL) = 2
+200525 20:59:49.389362 recvfrom(10, "NULL\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0", 52, 0, NULL, NULL) = 52
+200525 20:59:49.389417 recvfrom(10, 0x7f19f4003e18, 8192, 0, NULL, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+200525 20:59:49.389489 sendto(10, "\1NULL\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0", 53, 0, NULL, 0) = 53
+200519 20:59:49.389581 recvfrom(10 <unfinished ...>
+200525 20:59:49.389616 sendto(10, "\4\32\5READY\vSocket-Type\0\0\0\4PAIR", 28, 0, NULL, 0) = 28
+200519 20:59:49.389704 <... recvfrom resumed>, "\1NULL\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0", 53, 0, NULL, NULL) = 53
+200519 20:59:49.389797 recvfrom(10, "\4\32\5READY\vSocket-Type\0\0\0\4PAIR", 8192, 0, NULL, NULL) = 28
+200519 20:59:49.389931 sendto(10, "\4\32\5READY\vSocket-Type\0\0\0\4PAIR\0\00720 PING", 37, 0, NULL, 0) = 37
+200525 20:59:49.390015 recvfrom(10, "\4\32\5READY\vSocket-Type\0\0\0\4PAIR\0\00720 PING", 8192, 0, NULL, NULL) = 37
+200525 20:59:49.390148 write(8, "\1\0\0\0\0\0\0\0", 8) = 8
+200523 20:59:49.390506 write(6, "\1\0\0\0\0\0\0\0", 8) = 8
+200525 20:59:49.390748 sendto(10, "\0\tA 20 ping", 11, 0, NULL, 0) = 11
+200519 20:59:49.391053 recvfrom(10, "\0\tA 20 ping", 8192, 0, NULL, NULL) = 11
+200519 20:59:49.391327 write(9, "\1\0\0\0\0\0\0\0", 8) = 8
+200516 20:59:49.392608 write(6, "\1\0\0\0\0\0\0\0", 8) = 8
+200519 20:59:49.392899 sendto(10, "\0\r20 EXEC 2 4 5", 15, 0, NULL, 0) = 15
+200525 20:59:49.393009 recvfrom(10, "\0\r20 EXEC 2 4 5", 8192, 0, NULL, NULL) = 15
+200525 20:59:49.393166 write(8, "\1\0\0\0\0\0\0\0", 8) = 8
+200523 20:59:49.413906 write(6, "\1\0\0\0\0\0\0\0", 8) = 8
+200525 20:59:49.414050 sendto(10, "\0\6R 20 9", 8, 0, NULL, 0) = 8
+200519 20:59:49.414438 recvfrom(10, "\0\6R 20 9", 8192, 0, NULL, NULL) = 8
+200519 20:59:49.414497 write(9, "\1\0\0\0\0\0\0\0", 8) = 8
+200516 20:59:49.414604 write(1, "Ok:20: 9\n", 9) = 9
+200516 20:59:49.414660 write(4, "\1\0\0\0\0\0\0\0", 8) = 8
+200516 20:59:49.414690 kill(200523, SIGTERM) = 0
+200516 20:59:49.414711 wait4(200523 <unfinished ...>
+200523 20:59:49.414719 --- SIGTERM {si_signo=SIGTERM, si_code=SI_USER, si_pid=200516, si_uid=1000} ---
+200526 20:59:49.414774 +++ killed by SIGTERM +++
+200525 20:59:49.414781 +++ killed by SIGTERM +++
+200518 20:59:49.414840 write(6, "\1\0\0\0\0\0\0\0", 8) = 8
+200519 20:59:49.414941 write(9, "\1\0\0\0\0\0\0\0", 8) = 8
+200518 20:59:49.415028 write(6, "\1\0\0\0\0\0\0\0", 8) = 8
+200519 20:59:49.415099 write(9, "\1\0\0\0\0\0\0\0", 8) = 8
+200524 20:59:49.415225 +++ killed by SIGTERM +++
+200523 20:59:49.415233 +++ killed by SIGTERM +++
+200516 20:59:49.415239 <... wait4 resumed>, NULL, 0, NULL) = 200523
+200516 20:59:49.415254 --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_KILLED, si_pid=200523, si_uid=1000, si_status=SIGTERM, si_utime=0, si_stime=0} ---
+200518 20:59:49.415263 write(4, "\1\0\0\0\0\0\0\0", 8 <unfinished ...>
+200516 20:59:49.415278 unlink("/tmp/oslab_200516_20" <unfinished ...>
+200518 20:59:49.415287 <... write resumed>) = 8
+200516 20:59:49.415307 <... unlink resumed>) = 0
+200518 20:59:49.415420 write(3, "\1\0\0\0\0\0\0\0", 8) = 8
+200516 20:59:49.415487 write(6, "\1\0\0\0\0\0\0\0", 8) = 8
+200518 20:59:49.415578 +++ exited with 0 +++
+200519 20:59:49.415695 +++ exited with 0 +++
+200516 20:59:49.416284 +++ exited with 0 +++
