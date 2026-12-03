@@ -1,14 +1,14 @@
 > create 10 -1
-Ok: 447105
+Ok: 59460
 > create 20 10
-Ok: 447111
+Ok: 59469
 > create 30 20
-Ok: 447115
+Ok: 59473
 > heartbit 150
 Ok
 > exec 10 3 1 2 3
 Ok:10: 6
-> kill -9 447111
+> kill -9 59469
 Heartbit: node 20 is unavailable now
 Heartbit: node 30 is unavailable now
 > exec 10 2 8 9

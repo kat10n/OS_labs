@@ -1,0 +1,10 @@
+> create 1 -1
+Ok: 59533
+> exec 1 10000000 [10 000 000 единиц]
+> heartbit 150
+Ok
+> kill -9 59533
+> exit
+Error:1: Node is unavailable
+Elapsed: 0.028 s
+exit code: 1
