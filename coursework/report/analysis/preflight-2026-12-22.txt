@@ -1,0 +1,65 @@
+Курсовой проект, вариант 3. Протокол проверки от 22.12.2026
+
+Проект GitLab МАИ     svace_test/student-eagalanova
+Ветка                 main
+Коммит                7a0eb54da2e3e9a7c33aec7d0dc056fdf3b75acb
+Система сборки        CMake, Debug
+Локальное окружение   Linux x86-64, GCC 16.2.1, CMake 4.3.0, Python 3.14, libzmq.so.5
+
+1. Состав проекта
+
+Исходники, CMakeLists.txt и интеграционный тест соответствуют коммиту
+7a0eb54d в GitLab МАИ. В следующем коммите 54ad9d86 добавлен только отчёт.
+Команды ниже выполняются из каталога coursework в репозитории OS_labs.
+
+  sha256sum --check report/analysis/SHA256SUMS
+  (cd report/analysis/svace-7a0eb54d && sha256sum --check SHA256SUMS)
+
+2. Локальная проверка
+
+Сборка с обычной компоновкой (ctest-linked.txt)
+  cmake -S . -B build/linked -DCMAKE_BUILD_TYPE=Debug
+  cmake --build build/linked --clean-first --parallel
+  ctest --test-dir build/linked --repeat until-fail:3 -V
+
+Сборка с загрузкой при выполнении (ctest-runtime.txt)
+  mkdir -p build/empty
+  cmake -S . -B build/runtime -DCMAKE_BUILD_TYPE=Debug \
+    -DCMAKE_FIND_ROOT_PATH="$PWD/build/empty" -DCMAKE_FIND_ROOT_PATH_MODE_LIBRARY=ONLY
+  cmake --build build/runtime --clean-first --parallel
+  ctest --test-dir build/runtime --repeat until-fail:3 -V
+
+Вторая конфигурация исключает libzmq из поиска CMake. При запуске обеим
+сборкам нужна реальная библиотека. По три запуска сценария в каждом режиме,
+все шесть успешны. Для таблицы 4 взята медиана 15 серий каждой длины.
+В опубликованных журналах локальные пути заменены относительными.
+
+3. Статический анализ
+
+Сборка e4e3b50f остановилась из-за ошибки кэша CMake, см. svace-e4e3b50f.
+Повторная сборка 7a0eb54d прошла успешно. В каталоге svace-7a0eb54d
+сохранены журналы задания svace-analysis. Для публикации убраны индикаторы
+прогресса, коды цвета и сведения о лицензии. Служебные пути и идентификатор
+контекста скрыты.
+Контрольные суммы соответствуют опубликованным копиям журналов.
+Svace 6.0.260921 проверил три модуля за 27 с. Два предупреждения
+(TAINTED_PTR.PATH_TRAVERSAL и PROC_USE.RAND) загружены в Svacer.
+Снимок svace-test-student-eagalanova/main/7a0eb54d.
+Результат анализа 551c61c5ef11f4a6ee7c46d6b5c9949c3c6d45a4.
+Файл svacer-upload.log заканчивается сообщением Upload SUCCESS.
+
+Локальные проверки GCC и Clang описаны отдельно в разделе 4.7 отчёта.
+Журналы gcc-fanalyzer.txt и clang-tidy.txt не входят в результаты Svace.
+
+4. Дополнительные проверки из раздела 4.6
+
+Команды выполняются из каталога coursework после сборки обоих вариантов.
+  gcc -std=c11 -Wall -Wextra -Wpedantic -D_POSIX_C_SOURCE=200809L -Isrc \
+    report/analysis/checks/board.c src/zmq_runtime.c -ldl -o build/board
+  ./build/board
+  python3 report/analysis/checks/score_path.py build/linked/server build/linked/client
+  python3 report/analysis/checks/score_path.py build/runtime/server build/runtime/client
+
+В контрольной программе board.c начальное состояние генератора задаётся
+только для эксперимента. Программа score_path.py использует временный каталог
+и локальный сокет IPC. Вывод этих проверок сохранён в checks/results.txt.

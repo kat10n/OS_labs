@@ -1,0 +1,101 @@
+Loaded '/usr/lib/svace-6.0.260921-x64-linux/config/settings.txt'
+Loaded '/usr/lib/svace-6.0.260921-x64-linux/config/warn-settings.txt'
+
+Analyzer version: 6.0.260921 (git rev c1662414f11824dc78deec9a744b9db71f2f444e 2026-09-23 11:54:45 +0300)
+Input producer version: 6.0.260921 (git rev c1662414f11824dc78deec9a744b9db71f2f444e 2026-09-23 11:54:45 +0300)
+LLVMParse version: 'Version 3.15.0. (LLVM 20.0).'.
+
+Skipping SharpChecker analysis because no stored data for SharpChecker found.
+
+Running Clang Static Analyzer analysis...
+ ├ (1/3) Analyzing compilation 'client.0b2ce4ec2375f754a4d85f1125e758db'.
+ ├ (2/3) Analyzing compilation 'zmq_runtime.eed88c60dd55d974eccb00e18a6e5001'.
+ ├ (3/3) Analyzing compilation 'server.17c2c9d75627c5f7b48677ab872d8943'.
+
+CSA analysis 3s
+
+Running Spotbugs analysis...
+
+SpotBugs analysis 605ms
+
+Reading UAST files...
+Running UAST analysis...
+
+Successfully analyzed 0 out of 0 UAST files
+
+UAST analysis 199ms
+
+Intermediate representation files number: 3
+Running SvEng analysis for C/C++...
+Defining module targets...
+Number of modules for target x64 is 3.
+
+Analysing modules for target x64.
+Building link graph...
+Linking...
+Building call order graph...
+Reading specifications...
+Preliminary analysis phase...
+
+ ├ (1/11)  Analyzing: dlfcn.c.bc (dlfcn.c)
+ ├ (2/11)  Analyzing: stdlib.c.bc (stdlib.c)
+ ├ (3/11)  Analyzing: stdio.cpp.bc (stdio.cpp)
+ ├ (4/11)  Analyzing: wchar.cpp.bc (wchar.cpp)
+ ├ (5/11)  Analyzing: 541b476f87d0c4201595275db11bc0ba22f5bb8d (server.c)
+ ├ (6/11)  Analyzing: string.cpp.bc (string.cpp)
+ ├ (7/11)  Analyzing: 7ee79d997aacc5d1775e1d860710146b0a2a9cda (client.c)
+ ├ (8/11)  Analyzing: 854e12e9c5de1a05bd52c3cb29fbea239db2875d (zmq_runtime.c)
+ ├ (9/11)  Analyzing: errno.c.bc (errno.c)
+ ├ (10/11) Analyzing: unistd.c.bc (unistd.c)
+ ├ (11/11) Analyzing: time.c.bc (time.c)
+Preliminary phase time: 624ms
+Main interprocedural analysis phase...
+Using 4 threads for analysis.
+ ├ (19/40) remove_game              (from server.c)
+ ├ (23/40) find_game                (from server.c)
+ ├ (31/40) notify                   (from server.c)
+ ├ (36/40) remove_player            (from server.c)
+ ├ (38/40) cleanup                  (from server.c)
+ ├ (39/40) process                  (from server.c)
+ ├ (40/40) main                     (from server.c)
+Sensitive phase time: 10s
+Cleaning used resources...
+Cleaning annotation folder...
+Time for cleanup: 1ms
+
+Completed analysis of
+* 40 project functions
+* 47 specification functions
+
+SvEng analysis 18s
+
+Importing Mypy results...
+
+Mypy import 1ms
+Warning suppression...
+Suppression time: 78ms
+
+Analysis results:
+[TAINTED]
+  TAINTED_PTR.PATH_TRAVERSAL: 1
+[OTHER]
+  PROC_USE.RAND: 1
+Total warnings: 2
+
+Number of analyzed source code lines: 13597
+Warning density (per million lines of code): 147.09
+
+The results are written in the directory:
+   <project>/.svace-dir/analyze-res
+Svace results ID (only svres): 551c61c5ef11f4a6ee7c46d6b5c9949c3c6d45a4
+Results are for build: 923b8c8ba0b9deb6dba6b3b85e4611138ccec95c
+Results are for task: d4dbf82e2ef7aee8ae369bb16684985aa20a57d2
+Full results object ID (with settings etc.): f20ac82802e16becbd1d22dfd2b41853fa79ded0
+Flush results to persistent cache.
+
+CSA analysis SUCCEEDED in 3s
+SpotBugs analysis SUCCEEDED in 605ms
+UAST analysis SUCCEEDED in 199ms
+SvEng analysis SUCCEEDED in 18s
+Mypy import SUCCEEDED in 1ms
+Total operating time:  27s

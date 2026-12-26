@@ -1,0 +1,55 @@
+UpdateCTestConfiguration  from :build/runtime/DartConfiguration.tcl
+Test project build/runtime
+Constructing a list of tests
+Done constructing a list of tests
+Updating test list for fixtures
+Added 0 tests to meet fixture requirements
+Checking test dependency graph...
+Checking test dependency graph end
+test 1
+    Start 1: integration
+
+1: Test command: /usr/bin/python3.14 "tests/integration.py" "build/runtime/server" "build/runtime/client"
+1: Working Directory: build/runtime
+1: Test timeout computed to be: 50
+1: PASS: interactive login, stats, quit, busy and invalid names
+1: PASS: hidden fleet, turns, invalid/repeated shots, 20 hits, win and loss
+1: PASS: two rooms, full room, miss, leave, invalid frames and arguments
+1: PASS: both scores restored after restart
+1: BENCH n=100 ms=4.314,4.779,3.811,3.661,3.799 median_ms=3.811 per_request_ms=0.0381
+1: BENCH n=500 ms=15.756,11.500,14.335,12.979,15.798 median_ms=14.335 per_request_ms=0.0287
+1: BENCH n=1000 ms=29.773,32.121,26.195,25.810,25.508 median_ms=26.195 per_request_ms=0.0262
+1: PASS: duplicate score entries rejected
+    Test #1: integration ......................   Passed    0.30 sec
+    Start 1: integration
+
+1: Test command: /usr/bin/python3.14 "tests/integration.py" "build/runtime/server" "build/runtime/client"
+1: Working Directory: build/runtime
+1: Test timeout computed to be: 50
+1: PASS: interactive login, stats, quit, busy and invalid names
+1: PASS: hidden fleet, turns, invalid/repeated shots, 20 hits, win and loss
+1: PASS: two rooms, full room, miss, leave, invalid frames and arguments
+1: PASS: both scores restored after restart
+1: BENCH n=100 ms=3.390,4.030,3.754,3.629,2.259 median_ms=3.629 per_request_ms=0.0363
+1: BENCH n=500 ms=17.775,12.971,14.401,15.228,18.498 median_ms=15.228 per_request_ms=0.0305
+1: BENCH n=1000 ms=24.405,22.781,42.494,35.524,42.665 median_ms=35.524 per_request_ms=0.0355
+1: PASS: duplicate score entries rejected
+    Test #1: integration ......................   Passed    0.33 sec
+    Start 1: integration
+
+1: Test command: /usr/bin/python3.14 "tests/integration.py" "build/runtime/server" "build/runtime/client"
+1: Working Directory: build/runtime
+1: Test timeout computed to be: 50
+1: PASS: interactive login, stats, quit, busy and invalid names
+1: PASS: hidden fleet, turns, invalid/repeated shots, 20 hits, win and loss
+1: PASS: two rooms, full room, miss, leave, invalid frames and arguments
+1: PASS: both scores restored after restart
+1: BENCH n=100 ms=3.768,3.115,3.179,2.756,3.795 median_ms=3.179 per_request_ms=0.0318
+1: BENCH n=500 ms=18.212,15.347,18.779,17.663,17.898 median_ms=17.898 per_request_ms=0.0358
+1: BENCH n=1000 ms=28.138,31.025,26.322,32.184,27.337 median_ms=28.138 per_request_ms=0.0281
+1: PASS: duplicate score entries rejected
+1/1 Test #1: integration ......................   Passed    0.31 sec
+
+100% tests passed, 0 tests failed out of 1
+
+Total Test time (real) =   0.94 sec

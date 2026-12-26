@@ -1,0 +1,19 @@
+Error: could not load cache
+svace build: error: The build command exited with non-zero code 1.
+Svace will not try to create a build object for a failed build.
+
+If you believe that this failure is caused by 'svace build',
+please check the following points.
+
+* If you use a shell/batch script, ensure that its last executed
+  command succeeds.
+
+* Try running exactly the same build command in exactly the same
+  environment without 'svace build' and check that its exit code
+  is zero (use 'echo $?' (POSIX) or 'echo %errorlevel%' (cmd.exe)).
+
+* If you put the Svace project directory into your build directory,
+  check that your build system doesn't tamper with it,
+  or move it to another location and use --svace-dir option.
+
+If nothing helps, please report a bug to Svace developers.

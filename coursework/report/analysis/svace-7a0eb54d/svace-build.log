@@ -1,0 +1,14 @@
+[ 16%] Building C object CMakeFiles/client.dir/src/client.c.o
+[ 33%] Building C object CMakeFiles/client.dir/src/zmq_runtime.c.o
+[ 50%] Building C object CMakeFiles/server.dir/src/server.c.o
+[ 66%] Building C object CMakeFiles/server.dir/src/zmq_runtime.c.o
+[ 83%] Linking C executable client
+[100%] Linking C executable server
+[100%] Built target client
+[100%] Built target server
+Making linker interception information file...
+
+Now Svace will preprocess captured data.
+Processing source code markup data...
+Assembled build object: [BUILD]923b8c8ba0b9deb6dba6b3b85e4611138ccec95c
+  3 C/C++ units are ready.

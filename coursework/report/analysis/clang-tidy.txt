@@ -1,0 +1,438 @@
+[1/3] Processing file src/server.c.
+19 warnings generated.
+[2/3] Processing file src/client.c.
+27 warnings generated.
+[3/3] Processing file src/zmq_runtime.c.
+50 warnings generated.
+src/client.c:23:5: warning: Call to function 'fprintf' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+   23 |     fprintf(stderr, "Ошибка отправки\n");
+      |     ^~~~~~~
+src/client.c:23:5: note: Call to function 'fprintf' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11
+   23 |     fprintf(stderr, "Ошибка отправки\n");
+      |     ^~~~~~~
+src/client.c:63:5: warning: Call to function 'fprintf' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+   63 |     fprintf(stderr, "Ошибка ZeroMQ context\n");
+      |     ^~~~~~~
+src/client.c:63:5: note: Call to function 'fprintf' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11
+   63 |     fprintf(stderr, "Ошибка ZeroMQ context\n");
+      |     ^~~~~~~
+src/client.c:68:5: warning: Call to function 'fprintf' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+   68 |     fprintf(stderr, "Ошибка ZeroMQ socket\n");
+      |     ^~~~~~~
+src/client.c:68:5: note: Call to function 'fprintf' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11
+   68 |     fprintf(stderr, "Ошибка ZeroMQ socket\n");
+      |     ^~~~~~~
+src/client.c:78:5: warning: Call to function 'fprintf' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+   78 |     fprintf(stderr, "Ошибка подключения\n");
+      |     ^~~~~~~
+src/client.c:78:5: note: Call to function 'fprintf' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11
+   78 |     fprintf(stderr, "Ошибка подключения\n");
+      |     ^~~~~~~
+src/client.c:84:3: warning: Call to function 'snprintf' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'snprintf_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+   84 |   snprintf(hello, sizeof hello, "HELLO %s", login);
+      |   ^~~~~~~~
+src/client.c:84:3: note: Call to function 'snprintf' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'snprintf_s' in case of C11
+   84 |   snprintf(hello, sizeof hello, "HELLO %s", login);
+      |   ^~~~~~~~
+src/client.c:91:7: warning: Call to function 'fprintf' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+   91 |       fprintf(stderr, "%.*s\n", count, reply);
+      |       ^~~~~~~
+src/client.c:91:7: note: Call to function 'fprintf' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11
+   91 |       fprintf(stderr, "%.*s\n", count, reply);
+      |       ^~~~~~~
+src/client.c:126:11: warning: Call to function 'fprintf' is insecure as it does not provide bounding of the memory buffer or security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+  126 |           fprintf(stderr, "%s\n", buf + 10);
+      |           ^~~~~~~
+src/client.c:126:11: note: Call to function 'fprintf' is insecure as it does not provide bounding of the memory buffer or security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11
+  126 |           fprintf(stderr, "%s\n", buf + 10);
+      |           ^~~~~~~
+src/client.c:146:13: warning: Call to function 'fprintf' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+  146 |             fprintf(stderr,
+      |             ^~~~~~~
+src/client.c:146:13: note: Call to function 'fprintf' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11
+  146 |             fprintf(stderr,
+      |             ^~~~~~~
+src/server.c:76:3: warning: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+   76 |   memcpy(dst, src, strlen(src) + 1);
+      |   ^~~~~~
+src/server.c:76:3: note: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11
+   76 |   memcpy(dst, src, strlen(src) + 1);
+      |   ^~~~~~
+src/server.c:130:9: warning: Call to function 'sscanf' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'sscanf_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+  130 |     if (sscanf(line, "%25s %lu %lu %c", name, &wins, &losses, &extra) != 3 ||
+      |         ^~~~~~
+src/server.c:130:9: note: Call to function 'sscanf' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'sscanf_s' in case of C11
+  130 |     if (sscanf(line, "%25s %lu %lu %c", name, &wins, &losses, &extra) != 3 ||
+      |         ^~~~~~
+src/server.c:155:3: warning: Call to function 'snprintf' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'snprintf_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+  155 |   snprintf(tmp, len, "%s.tmp.XXXXXX", s->score_path);
+      |   ^~~~~~~~
+src/server.c:155:3: note: Call to function 'snprintf' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'snprintf_s' in case of C11
+  155 |   snprintf(tmp, len, "%s.tmp.XXXXXX", s->score_path);
+      |   ^~~~~~~~
+src/server.c:170:9: warning: Call to function 'fprintf' is insecure as it does not provide bounding of the memory buffer or security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+  170 |     if (fprintf(f, "%s %u %u\n", v->name, v->wins, v->losses) < 0)
+      |         ^~~~~~~
+src/server.c:170:9: note: Call to function 'fprintf' is insecure as it does not provide bounding of the memory buffer or security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11
+  170 |     if (fprintf(f, "%s %u %u\n", v->name, v->wins, v->losses) < 0)
+      |         ^~~~~~~
+src/server.c:223:5: warning: Call to function 'fprintf' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+  223 |     fprintf(stderr, "Ошибка отправки\n");
+      |     ^~~~~~~
+src/server.c:223:5: note: Call to function 'fprintf' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11
+  223 |     fprintf(stderr, "Ошибка отправки\n");
+      |     ^~~~~~~
+src/server.c:230:16: warning: Call to function 'snprintf' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'snprintf_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+  230 |   int header = snprintf(out, cap, "   A B C D E F G H I J\n");
+      |                ^~~~~~~~
+src/server.c:230:16: note: Call to function 'snprintf' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'snprintf_s' in case of C11
+  230 |   int header = snprintf(out, cap, "   A B C D E F G H I J\n");
+      |                ^~~~~~~~
+src/server.c:235:13: warning: Call to function 'snprintf' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'snprintf_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+  235 |     int w = snprintf(out + n, cap - n, "%2d ", y + 1);
+      |             ^~~~~~~~
+src/server.c:235:13: note: Call to function 'snprintf' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'snprintf_s' in case of C11
+  235 |     int w = snprintf(out + n, cap - n, "%2d ", y + 1);
+      |             ^~~~~~~~
+src/server.c:263:3: warning: Call to function 'snprintf' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'snprintf_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+  263 |   snprintf(msg, sizeof msg,
+      |   ^~~~~~~~
+src/server.c:263:3: note: Call to function 'snprintf' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'snprintf_s' in case of C11
+  263 |   snprintf(msg, sizeof msg,
+      |   ^~~~~~~~
+src/server.c:336:3: warning: Call to function 'snprintf' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'snprintf_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+  336 |   snprintf(msg, sizeof msg, "%s стреляет в %s: %s", p->name, arg,
+      |   ^~~~~~~~
+src/server.c:336:3: note: Call to function 'snprintf' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'snprintf_s' in case of C11
+  336 |   snprintf(msg, sizeof msg, "%s стреляет в %s: %s", p->name, arg,
+      |   ^~~~~~~~
+src/server.c:364:7: warning: Call to function 'fprintf' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+  364 |       fprintf(stderr, "Ошибка записи статистики\n");
+      |       ^~~~~~~
+src/server.c:364:7: note: Call to function 'fprintf' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11
+  364 |       fprintf(stderr, "Ошибка записи статистики\n");
+      |       ^~~~~~~
+src/server.c:379:16: warning: Call to function 'sscanf' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'sscanf_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+  379 |   int fields = sscanf(cmd, "%63s %127s %1s", action, arg, extra);
+      |                ^~~~~~
+src/server.c:379:16: note: Call to function 'sscanf' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'sscanf_s' in case of C11
+  379 |   int fields = sscanf(cmd, "%63s %127s %1s", action, arg, extra);
+      |                ^~~~~~
+src/server.c:403:5: warning: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+  403 |     memcpy(p->id, id, id_len);
+      |     ^~~~~~
+src/server.c:403:5: note: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11
+  403 |     memcpy(p->id, id, id_len);
+      |     ^~~~~~
+src/server.c:409:5: warning: Call to function 'snprintf' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'snprintf_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+  409 |     snprintf(msg, sizeof msg, "OK Добро пожаловать, %s! Введите /help.", arg);
+      |     ^~~~~~~~
+src/server.c:409:5: note: Call to function 'snprintf' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'snprintf_s' in case of C11
+  409 |     snprintf(msg, sizeof msg, "OK Добро пожаловать, %s! Введите /help.", arg);
+      |     ^~~~~~~~
+src/server.c:483:9: warning: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+  483 |         memcpy(msg + used, g->name, l + 1);
+      |         ^~~~~~
+src/server.c:483:9: note: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11
+  483 |         memcpy(msg + used, g->name, l + 1);
+      |         ^~~~~~
+src/server.c:499:7: warning: Call to function 'snprintf' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'snprintf_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+  499 |       snprintf(msg, sizeof msg, "Статистика %s: победы=%u, поражения=%u", name,
+      |       ^~~~~~~~
+src/server.c:499:7: note: Call to function 'snprintf' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'snprintf_s' in case of C11
+  499 |       snprintf(msg, sizeof msg, "Статистика %s: победы=%u, поражения=%u", name,
+      |       ^~~~~~~~
+src/server.c:527:5: warning: Call to function 'fprintf' is insecure as it does not provide bounding of the memory buffer or security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+  527 |     fprintf(stderr, "Не удалось прочитать файл статистики: %s\n", s.score_path);
+      |     ^~~~~~~
+src/server.c:527:5: note: Call to function 'fprintf' is insecure as it does not provide bounding of the memory buffer or security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11
+  527 |     fprintf(stderr, "Не удалось прочитать файл статистики: %s\n", s.score_path);
+      |     ^~~~~~~
+src/server.c:533:5: warning: Call to function 'fprintf' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+  533 |     fprintf(stderr, "Ошибка ZeroMQ context\n");
+      |     ^~~~~~~
+src/server.c:533:5: note: Call to function 'fprintf' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11
+  533 |     fprintf(stderr, "Ошибка ZeroMQ context\n");
+      |     ^~~~~~~
+src/server.c:539:5: warning: Call to function 'fprintf' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+  539 |     fprintf(stderr, "Ошибка ZeroMQ socket\n");
+      |     ^~~~~~~
+src/server.c:539:5: note: Call to function 'fprintf' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11
+  539 |     fprintf(stderr, "Ошибка ZeroMQ socket\n");
+      |     ^~~~~~~
+src/server.c:548:5: warning: Call to function 'fprintf' is insecure as it does not provide bounding of the memory buffer or security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+  548 |     fprintf(stderr, "Не удалось открыть %s\n", endpoint);
+      |     ^~~~~~~
+src/server.c:548:5: note: Call to function 'fprintf' is insecure as it does not provide bounding of the memory buffer or security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11
+  548 |     fprintf(stderr, "Не удалось открыть %s\n", endpoint);
+      |     ^~~~~~~
+src/zmq_runtime.c:57:5: warning: Call to function 'fprintf' is insecure as it does not provide bounding of the memory buffer or security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+   57 |     fprintf(stderr, "Для запуска установите ZeroMQ (libzmq.so.5). %s\n",
+      |     ^~~~~~~
+src/zmq_runtime.c:57:5: note: Call to function 'fprintf' is insecure as it does not provide bounding of the memory buffer or security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11
+   57 |     fprintf(stderr, "Для запуска установите ZeroMQ (libzmq.so.5). %s\n",
+      |     ^~~~~~~
+src/zmq_runtime.c:61:3: warning: Call to function 'fprintf' is insecure as it does not provide bounding of the memory buffer or security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+   61 |   RESOLVE(context_new, "zmq_ctx_new");
+      |   ^
+src/zmq_runtime.c:45:7: note: expanded from macro 'RESOLVE'
+   45 |       fprintf(stderr, "В libzmq.so.5 отсутствует функция %s\n", name);         \
+      |       ^~~~~~~
+src/zmq_runtime.c:61:3: note: Call to function 'fprintf' is insecure as it does not provide bounding of the memory buffer or security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11
+   61 |   RESOLVE(context_new, "zmq_ctx_new");
+      |   ^
+src/zmq_runtime.c:45:7: note: expanded from macro 'RESOLVE'
+   45 |       fprintf(stderr, "В libzmq.so.5 отсутствует функция %s\n", name);         \
+      |       ^~~~~~~
+src/zmq_runtime.c:61:3: warning: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+   61 |   RESOLVE(context_new, "zmq_ctx_new");
+      |   ^
+src/zmq_runtime.c:49:5: note: expanded from macro 'RESOLVE'
+   49 |     memcpy(&(dest), &symbol, sizeof(dest));                                    \
+      |     ^~~~~~
+src/zmq_runtime.c:61:3: note: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11
+   61 |   RESOLVE(context_new, "zmq_ctx_new");
+      |   ^
+src/zmq_runtime.c:49:5: note: expanded from macro 'RESOLVE'
+   49 |     memcpy(&(dest), &symbol, sizeof(dest));                                    \
+      |     ^~~~~~
+src/zmq_runtime.c:62:3: warning: Call to function 'fprintf' is insecure as it does not provide bounding of the memory buffer or security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+   62 |   RESOLVE(real_zmq_ctx_term, "zmq_ctx_term");
+      |   ^
+src/zmq_runtime.c:45:7: note: expanded from macro 'RESOLVE'
+   45 |       fprintf(stderr, "В libzmq.so.5 отсутствует функция %s\n", name);         \
+      |       ^~~~~~~
+src/zmq_runtime.c:62:3: note: Call to function 'fprintf' is insecure as it does not provide bounding of the memory buffer or security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11
+   62 |   RESOLVE(real_zmq_ctx_term, "zmq_ctx_term");
+      |   ^
+src/zmq_runtime.c:45:7: note: expanded from macro 'RESOLVE'
+   45 |       fprintf(stderr, "В libzmq.so.5 отсутствует функция %s\n", name);         \
+      |       ^~~~~~~
+src/zmq_runtime.c:62:3: warning: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+   62 |   RESOLVE(real_zmq_ctx_term, "zmq_ctx_term");
+      |   ^
+src/zmq_runtime.c:49:5: note: expanded from macro 'RESOLVE'
+   49 |     memcpy(&(dest), &symbol, sizeof(dest));                                    \
+      |     ^~~~~~
+src/zmq_runtime.c:62:3: note: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11
+   62 |   RESOLVE(real_zmq_ctx_term, "zmq_ctx_term");
+      |   ^
+src/zmq_runtime.c:49:5: note: expanded from macro 'RESOLVE'
+   49 |     memcpy(&(dest), &symbol, sizeof(dest));                                    \
+      |     ^~~~~~
+src/zmq_runtime.c:63:3: warning: Call to function 'fprintf' is insecure as it does not provide bounding of the memory buffer or security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+   63 |   RESOLVE(real_zmq_socket, "zmq_socket");
+      |   ^
+src/zmq_runtime.c:45:7: note: expanded from macro 'RESOLVE'
+   45 |       fprintf(stderr, "В libzmq.so.5 отсутствует функция %s\n", name);         \
+      |       ^~~~~~~
+src/zmq_runtime.c:63:3: note: Call to function 'fprintf' is insecure as it does not provide bounding of the memory buffer or security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11
+   63 |   RESOLVE(real_zmq_socket, "zmq_socket");
+      |   ^
+src/zmq_runtime.c:45:7: note: expanded from macro 'RESOLVE'
+   45 |       fprintf(stderr, "В libzmq.so.5 отсутствует функция %s\n", name);         \
+      |       ^~~~~~~
+src/zmq_runtime.c:63:3: warning: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+   63 |   RESOLVE(real_zmq_socket, "zmq_socket");
+      |   ^
+src/zmq_runtime.c:49:5: note: expanded from macro 'RESOLVE'
+   49 |     memcpy(&(dest), &symbol, sizeof(dest));                                    \
+      |     ^~~~~~
+src/zmq_runtime.c:63:3: note: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11
+   63 |   RESOLVE(real_zmq_socket, "zmq_socket");
+      |   ^
+src/zmq_runtime.c:49:5: note: expanded from macro 'RESOLVE'
+   49 |     memcpy(&(dest), &symbol, sizeof(dest));                                    \
+      |     ^~~~~~
+src/zmq_runtime.c:64:3: warning: Call to function 'fprintf' is insecure as it does not provide bounding of the memory buffer or security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+   64 |   RESOLVE(real_zmq_close, "zmq_close");
+      |   ^
+src/zmq_runtime.c:45:7: note: expanded from macro 'RESOLVE'
+   45 |       fprintf(stderr, "В libzmq.so.5 отсутствует функция %s\n", name);         \
+      |       ^~~~~~~
+src/zmq_runtime.c:64:3: note: Call to function 'fprintf' is insecure as it does not provide bounding of the memory buffer or security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11
+   64 |   RESOLVE(real_zmq_close, "zmq_close");
+      |   ^
+src/zmq_runtime.c:45:7: note: expanded from macro 'RESOLVE'
+   45 |       fprintf(stderr, "В libzmq.so.5 отсутствует функция %s\n", name);         \
+      |       ^~~~~~~
+src/zmq_runtime.c:64:3: warning: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+   64 |   RESOLVE(real_zmq_close, "zmq_close");
+      |   ^
+src/zmq_runtime.c:49:5: note: expanded from macro 'RESOLVE'
+   49 |     memcpy(&(dest), &symbol, sizeof(dest));                                    \
+      |     ^~~~~~
+src/zmq_runtime.c:64:3: note: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11
+   64 |   RESOLVE(real_zmq_close, "zmq_close");
+      |   ^
+src/zmq_runtime.c:49:5: note: expanded from macro 'RESOLVE'
+   49 |     memcpy(&(dest), &symbol, sizeof(dest));                                    \
+      |     ^~~~~~
+src/zmq_runtime.c:65:3: warning: Call to function 'fprintf' is insecure as it does not provide bounding of the memory buffer or security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+   65 |   RESOLVE(real_zmq_bind, "zmq_bind");
+      |   ^
+src/zmq_runtime.c:45:7: note: expanded from macro 'RESOLVE'
+   45 |       fprintf(stderr, "В libzmq.so.5 отсутствует функция %s\n", name);         \
+      |       ^~~~~~~
+src/zmq_runtime.c:65:3: note: Call to function 'fprintf' is insecure as it does not provide bounding of the memory buffer or security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11
+   65 |   RESOLVE(real_zmq_bind, "zmq_bind");
+      |   ^
+src/zmq_runtime.c:45:7: note: expanded from macro 'RESOLVE'
+   45 |       fprintf(stderr, "В libzmq.so.5 отсутствует функция %s\n", name);         \
+      |       ^~~~~~~
+src/zmq_runtime.c:65:3: warning: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+   65 |   RESOLVE(real_zmq_bind, "zmq_bind");
+      |   ^
+src/zmq_runtime.c:49:5: note: expanded from macro 'RESOLVE'
+   49 |     memcpy(&(dest), &symbol, sizeof(dest));                                    \
+      |     ^~~~~~
+src/zmq_runtime.c:65:3: note: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11
+   65 |   RESOLVE(real_zmq_bind, "zmq_bind");
+      |   ^
+src/zmq_runtime.c:49:5: note: expanded from macro 'RESOLVE'
+   49 |     memcpy(&(dest), &symbol, sizeof(dest));                                    \
+      |     ^~~~~~
+src/zmq_runtime.c:66:3: warning: Call to function 'fprintf' is insecure as it does not provide bounding of the memory buffer or security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+   66 |   RESOLVE(real_zmq_connect, "zmq_connect");
+      |   ^
+src/zmq_runtime.c:45:7: note: expanded from macro 'RESOLVE'
+   45 |       fprintf(stderr, "В libzmq.so.5 отсутствует функция %s\n", name);         \
+      |       ^~~~~~~
+src/zmq_runtime.c:66:3: note: Call to function 'fprintf' is insecure as it does not provide bounding of the memory buffer or security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11
+   66 |   RESOLVE(real_zmq_connect, "zmq_connect");
+      |   ^
+src/zmq_runtime.c:45:7: note: expanded from macro 'RESOLVE'
+   45 |       fprintf(stderr, "В libzmq.so.5 отсутствует функция %s\n", name);         \
+      |       ^~~~~~~
+src/zmq_runtime.c:66:3: warning: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+   66 |   RESOLVE(real_zmq_connect, "zmq_connect");
+      |   ^
+src/zmq_runtime.c:49:5: note: expanded from macro 'RESOLVE'
+   49 |     memcpy(&(dest), &symbol, sizeof(dest));                                    \
+      |     ^~~~~~
+src/zmq_runtime.c:66:3: note: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11
+   66 |   RESOLVE(real_zmq_connect, "zmq_connect");
+      |   ^
+src/zmq_runtime.c:49:5: note: expanded from macro 'RESOLVE'
+   49 |     memcpy(&(dest), &symbol, sizeof(dest));                                    \
+      |     ^~~~~~
+src/zmq_runtime.c:67:3: warning: Call to function 'fprintf' is insecure as it does not provide bounding of the memory buffer or security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+   67 |   RESOLVE(real_zmq_setsockopt, "zmq_setsockopt");
+      |   ^
+src/zmq_runtime.c:45:7: note: expanded from macro 'RESOLVE'
+   45 |       fprintf(stderr, "В libzmq.so.5 отсутствует функция %s\n", name);         \
+      |       ^~~~~~~
+src/zmq_runtime.c:67:3: note: Call to function 'fprintf' is insecure as it does not provide bounding of the memory buffer or security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11
+   67 |   RESOLVE(real_zmq_setsockopt, "zmq_setsockopt");
+      |   ^
+src/zmq_runtime.c:45:7: note: expanded from macro 'RESOLVE'
+   45 |       fprintf(stderr, "В libzmq.so.5 отсутствует функция %s\n", name);         \
+      |       ^~~~~~~
+src/zmq_runtime.c:67:3: warning: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+   67 |   RESOLVE(real_zmq_setsockopt, "zmq_setsockopt");
+      |   ^
+src/zmq_runtime.c:49:5: note: expanded from macro 'RESOLVE'
+   49 |     memcpy(&(dest), &symbol, sizeof(dest));                                    \
+      |     ^~~~~~
+src/zmq_runtime.c:67:3: note: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11
+   67 |   RESOLVE(real_zmq_setsockopt, "zmq_setsockopt");
+      |   ^
+src/zmq_runtime.c:49:5: note: expanded from macro 'RESOLVE'
+   49 |     memcpy(&(dest), &symbol, sizeof(dest));                                    \
+      |     ^~~~~~
+src/zmq_runtime.c:68:3: warning: Call to function 'fprintf' is insecure as it does not provide bounding of the memory buffer or security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+   68 |   RESOLVE(real_zmq_getsockopt, "zmq_getsockopt");
+      |   ^
+src/zmq_runtime.c:45:7: note: expanded from macro 'RESOLVE'
+   45 |       fprintf(stderr, "В libzmq.so.5 отсутствует функция %s\n", name);         \
+      |       ^~~~~~~
+src/zmq_runtime.c:68:3: note: Call to function 'fprintf' is insecure as it does not provide bounding of the memory buffer or security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11
+   68 |   RESOLVE(real_zmq_getsockopt, "zmq_getsockopt");
+      |   ^
+src/zmq_runtime.c:45:7: note: expanded from macro 'RESOLVE'
+   45 |       fprintf(stderr, "В libzmq.so.5 отсутствует функция %s\n", name);         \
+      |       ^~~~~~~
+src/zmq_runtime.c:68:3: warning: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+   68 |   RESOLVE(real_zmq_getsockopt, "zmq_getsockopt");
+      |   ^
+src/zmq_runtime.c:49:5: note: expanded from macro 'RESOLVE'
+   49 |     memcpy(&(dest), &symbol, sizeof(dest));                                    \
+      |     ^~~~~~
+src/zmq_runtime.c:68:3: note: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11
+   68 |   RESOLVE(real_zmq_getsockopt, "zmq_getsockopt");
+      |   ^
+src/zmq_runtime.c:49:5: note: expanded from macro 'RESOLVE'
+   49 |     memcpy(&(dest), &symbol, sizeof(dest));                                    \
+      |     ^~~~~~
+src/zmq_runtime.c:69:3: warning: Call to function 'fprintf' is insecure as it does not provide bounding of the memory buffer or security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+   69 |   RESOLVE(real_zmq_send, "zmq_send");
+      |   ^
+src/zmq_runtime.c:45:7: note: expanded from macro 'RESOLVE'
+   45 |       fprintf(stderr, "В libzmq.so.5 отсутствует функция %s\n", name);         \
+      |       ^~~~~~~
+src/zmq_runtime.c:69:3: note: Call to function 'fprintf' is insecure as it does not provide bounding of the memory buffer or security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11
+   69 |   RESOLVE(real_zmq_send, "zmq_send");
+      |   ^
+src/zmq_runtime.c:45:7: note: expanded from macro 'RESOLVE'
+   45 |       fprintf(stderr, "В libzmq.so.5 отсутствует функция %s\n", name);         \
+      |       ^~~~~~~
+src/zmq_runtime.c:69:3: warning: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+   69 |   RESOLVE(real_zmq_send, "zmq_send");
+      |   ^
+src/zmq_runtime.c:49:5: note: expanded from macro 'RESOLVE'
+   49 |     memcpy(&(dest), &symbol, sizeof(dest));                                    \
+      |     ^~~~~~
+src/zmq_runtime.c:69:3: note: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11
+   69 |   RESOLVE(real_zmq_send, "zmq_send");
+      |   ^
+src/zmq_runtime.c:49:5: note: expanded from macro 'RESOLVE'
+   49 |     memcpy(&(dest), &symbol, sizeof(dest));                                    \
+      |     ^~~~~~
+src/zmq_runtime.c:70:3: warning: Call to function 'fprintf' is insecure as it does not provide bounding of the memory buffer or security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+   70 |   RESOLVE(real_zmq_recv, "zmq_recv");
+      |   ^
+src/zmq_runtime.c:45:7: note: expanded from macro 'RESOLVE'
+   45 |       fprintf(stderr, "В libzmq.so.5 отсутствует функция %s\n", name);         \
+      |       ^~~~~~~
+src/zmq_runtime.c:70:3: note: Call to function 'fprintf' is insecure as it does not provide bounding of the memory buffer or security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11
+   70 |   RESOLVE(real_zmq_recv, "zmq_recv");
+      |   ^
+src/zmq_runtime.c:45:7: note: expanded from macro 'RESOLVE'
+   45 |       fprintf(stderr, "В libzmq.so.5 отсутствует функция %s\n", name);         \
+      |       ^~~~~~~
+src/zmq_runtime.c:70:3: warning: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+   70 |   RESOLVE(real_zmq_recv, "zmq_recv");
+      |   ^
+src/zmq_runtime.c:49:5: note: expanded from macro 'RESOLVE'
+   49 |     memcpy(&(dest), &symbol, sizeof(dest));                                    \
+      |     ^~~~~~
+src/zmq_runtime.c:70:3: note: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11
+   70 |   RESOLVE(real_zmq_recv, "zmq_recv");
+      |   ^
+src/zmq_runtime.c:49:5: note: expanded from macro 'RESOLVE'
+   49 |     memcpy(&(dest), &symbol, sizeof(dest));                                    \
+      |     ^~~~~~
+src/zmq_runtime.c:71:3: warning: Call to function 'fprintf' is insecure as it does not provide bounding of the memory buffer or security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+   71 |   RESOLVE(real_zmq_poll, "zmq_poll");
+      |   ^
+src/zmq_runtime.c:45:7: note: expanded from macro 'RESOLVE'
+   45 |       fprintf(stderr, "В libzmq.so.5 отсутствует функция %s\n", name);         \
+      |       ^~~~~~~
+src/zmq_runtime.c:71:3: note: Call to function 'fprintf' is insecure as it does not provide bounding of the memory buffer or security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11
+   71 |   RESOLVE(real_zmq_poll, "zmq_poll");
+      |   ^
+src/zmq_runtime.c:45:7: note: expanded from macro 'RESOLVE'
+   45 |       fprintf(stderr, "В libzmq.so.5 отсутствует функция %s\n", name);         \
+      |       ^~~~~~~
+src/zmq_runtime.c:71:3: warning: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11 [clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling]
+   71 |   RESOLVE(real_zmq_poll, "zmq_poll");
+      |   ^
+src/zmq_runtime.c:49:5: note: expanded from macro 'RESOLVE'
+   49 |     memcpy(&(dest), &symbol, sizeof(dest));                                    \
+      |     ^~~~~~
+src/zmq_runtime.c:71:3: note: Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11
+   71 |   RESOLVE(real_zmq_poll, "zmq_poll");
+      |   ^
+src/zmq_runtime.c:49:5: note: expanded from macro 'RESOLVE'
+   49 |     memcpy(&(dest), &symbol, sizeof(dest));                                    \
+      |     ^~~~~~

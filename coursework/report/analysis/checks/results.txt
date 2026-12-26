@@ -1,0 +1,10 @@
+Fleet counts, no touching ships, no shots: 1000/1000 passed
+Repeated sequence after srand(42): 1000/1000 identical boards
+Build: linked
+PASS: hidden fleet, turns, invalid/repeated shots, 20 hits, win and loss
+PASS: /stats and /create rejected names with '/'.
+PASS: only the configured data/session.txt was written. Both scores restored.
+Build: runtime
+PASS: hidden fleet, turns, invalid/repeated shots, 20 hits, win and loss
+PASS: /stats and /create rejected names with '/'.
+PASS: only the configured data/session.txt was written. Both scores restored.
